@@ -1,0 +1,42 @@
+[
+  {
+    "id": "usr-admin",
+    "nombre": "Admin DDS",
+    "email": "admin@dds.com",
+    "passwordHash": "$2b$10$0.FeB.RI/fsGcWABiL6d8u7HQXRqtjxRe6kwNCcMcCQlxuk/nD/QW",
+    "rol": "admin",
+    "activo": true
+  },
+  {
+    "id": "usr-lider",
+    "nombre": "Líder Proyecto",
+    "email": "lider@dds.com",
+    "passwordHash": "$2b$10$0.FeB.RI/fsGcWABiL6d8u7HQXRqtjxRe6kwNCcMcCQlxuk/nD/QW",
+    "rol": "lider",
+    "activo": true
+  },
+  {
+    "id": "usr-001",
+    "nombre": "Mica Torres",
+    "email": "mica@dds.com",
+    "passwordHash": "$2b$10$vwiKrBJGSTLGU2RxNTMBO.2v.bTXRAoSX481WXE29KXuEzyEzaCiG",
+    "rol": "colaborador",
+    "activo": true
+  },
+  {
+    "id": "usr-002",
+    "nombre": "Juan Pérez",
+    "email": "juan@dds.com",
+    "passwordHash": "$2b$10$vwiKrBJGSTLGU2RxNTMBO.2v.bTXRAoSX481WXE29KXuEzyEzaCiG",
+    "rol": "colaborador",
+    "activo": true
+  },
+  {
+    "id": "usr-003",
+    "nombre": "Ana García",
+    "email": "ana@dds.com",
+    "passwordHash": "$2b$10$vwiKrBJGSTLGU2RxNTMBO.2v.bTXRAoSX481WXE29KXuEzyEzaCiG",
+    "rol": "colaborador",
+    "activo": true
+  }
+]

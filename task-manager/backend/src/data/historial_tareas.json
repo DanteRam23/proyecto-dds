@@ -1,0 +1,86 @@
+[
+  {
+    "id": "752ea00c-aa70-45dc-94af-dc1009df0506",
+    "tareaId": "tar-1004",
+    "usuarioId": "usr-admin",
+    "accion": "edicion",
+    "fechaHora": "2026-06-12T21:17:21.543Z",
+    "valorAnterior": null,
+    "valorNuevo": {
+      "id": "tar-1004",
+      "proyectoId": "proy-001",
+      "titulo": "Pruebas de integración",
+      "descripcion": "Tests con Jest y Supertest",
+      "responsableId": "usr-001",
+      "prioridad": "critica",
+      "estado": "bloqueada",
+      "fechaLimite": "2026-06-10",
+      "createdAt": "2026-06-03T11:00:00.000Z"
+    }
+  },
+  {
+    "id": "b6afd0be-eb65-4a35-9d1d-2110a4800468",
+    "tareaId": "tar-1004",
+    "usuarioId": "usr-admin",
+    "accion": "cambio_estado",
+    "fechaHora": "2026-06-12T21:17:51.397Z",
+    "valorAnterior": {
+      "estado": "bloqueada"
+    },
+    "valorNuevo": {
+      "estado": "en_progreso"
+    }
+  },
+  {
+    "id": "2e081589-b815-468b-9521-d296e7dec917",
+    "tareaId": "tar-1004",
+    "usuarioId": "usr-admin",
+    "accion": "cambio_estado",
+    "fechaHora": "2026-06-12T21:18:02.693Z",
+    "valorAnterior": {
+      "estado": "en_progreso"
+    },
+    "valorNuevo": {
+      "estado": "bloqueada"
+    }
+  },
+  {
+    "id": "864e03ea-d406-40b1-a33d-c3b6776509b8",
+    "tareaId": "tar-1004",
+    "usuarioId": "usr-admin",
+    "accion": "cambio_estado",
+    "fechaHora": "2026-06-12T21:18:08.544Z",
+    "valorAnterior": {
+      "estado": "bloqueada"
+    },
+    "valorNuevo": {
+      "estado": "en_progreso"
+    }
+  },
+  {
+    "id": "02e0e68d-f138-42f0-8d45-d1cbbd3da8ff",
+    "tareaId": "tar-1004",
+    "usuarioId": "usr-admin",
+    "accion": "cambio_estado",
+    "fechaHora": "2026-06-12T21:18:09.660Z",
+    "valorAnterior": {
+      "estado": "en_progreso"
+    },
+    "valorNuevo": {
+      "estado": "finalizada"
+    }
+  },
+  {
+    "id": "483575e5-9b1a-458f-a1f4-7b05d29efc5f",
+    "tareaId": "tar-1015",
+    "usuarioId": "usr-admin",
+    "accion": "cambio_estado",
+    "fechaHora": "2026-06-12T21:18:19.590Z",
+    "valorAnterior": {
+      "estado": "en_progreso"
+    },
+    "valorNuevo": {
+      "estado": "finalizada"
+    }
+  }
+]

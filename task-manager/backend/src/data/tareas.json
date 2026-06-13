@@ -1,0 +1,167 @@
+[
+  {
+    "id": "tar-1001",
+    "proyectoId": "proy-001",
+    "titulo": "Implementar login",
+    "descripcion": "Crear endpoint y pantalla de login con JWT",
+    "responsableId": "usr-001",
+    "prioridad": "alta",
+    "estado": "en_progreso",
+    "fechaLimite": "2026-06-21",
+    "createdAt": "2026-06-01T10:30:00.000Z"
+  },
+  {
+    "id": "tar-1002",
+    "proyectoId": "proy-001",
+    "titulo": "Diseñar modelo de datos",
+    "descripcion": "Definir entidades y relaciones del dominio",
+    "responsableId": "usr-002",
+    "prioridad": "media",
+    "estado": "finalizada",
+    "fechaLimite": "2026-05-15",
+    "createdAt": "2026-05-01T09:00:00.000Z"
+  },
+  {
+    "id": "tar-1003",
+    "proyectoId": "proy-001",
+    "titulo": "Configurar CORS",
+    "descripcion": "Habilitar comunicación frontend-backend",
+    "responsableId": "usr-lider",
+    "prioridad": "baja",
+    "estado": "pendiente",
+    "fechaLimite": "2026-06-30",
+    "createdAt": "2026-06-05T14:00:00.000Z"
+  },
+  {
+    "id": "tar-1004",
+    "proyectoId": "proy-001",
+    "titulo": "Pruebas de integración",
+    "descripcion": "Tests con Jest y Supertest",
+    "responsableId": "usr-001",
+    "prioridad": "critica",
+    "estado": "finalizada",
+    "fechaLimite": "2026-06-10",
+    "createdAt": "2026-06-03T11:00:00.000Z"
+  },
+  {
+    "id": "tar-1005",
+    "proyectoId": "proy-002",
+    "titulo": "Listado de tareas con filtros",
+    "descripcion": "Tabla paginada con filtros combinables",
+    "responsableId": "usr-001",
+    "prioridad": "alta",
+    "estado": "en_progreso",
+    "fechaLimite": "2026-06-25",
+    "createdAt": "2026-06-06T08:00:00.000Z"
+  },
+  {
+    "id": "tar-1006",
+    "proyectoId": "proy-002",
+    "titulo": "Formulario alta/edición",
+    "descripcion": "Pantalla transaccional de tareas",
+    "responsableId": "usr-003",
+    "prioridad": "media",
+    "estado": "pendiente",
+    "fechaLimite": "2026-06-28",
+    "createdAt": "2026-06-07T10:00:00.000Z"
+  },
+  {
+    "id": "tar-1007",
+    "proyectoId": "proy-002",
+    "titulo": "Panel resumen admin",
+    "descripcion": "Dashboard con métricas agregadas",
+    "responsableId": "usr-lider",
+    "prioridad": "critica",
+    "estado": "pendiente",
+    "fechaLimite": "2026-06-20",
+    "createdAt": "2026-06-08T09:30:00.000Z"
+  },
+  {
+    "id": "tar-1008",
+    "proyectoId": "proy-002",
+    "titulo": "Rutas protegidas",
+    "descripcion": "Implementar guards por rol en React Router",
+    "responsableId": "usr-003",
+    "prioridad": "alta",
+    "estado": "cancelada",
+    "fechaLimite": "2026-06-15",
+    "createdAt": "2026-05-20T16:00:00.000Z"
+  },
+  {
+    "id": "tar-1009",
+    "proyectoId": "proy-003",
+    "titulo": "Prototipo navegación",
+    "descripcion": "Wireframes de pantallas principales",
+    "responsableId": "usr-002",
+    "prioridad": "baja",
+    "estado": "en_progreso",
+    "fechaLimite": "2026-05-01",
+    "createdAt": "2026-04-10T12:00:00.000Z"
+  },
+  {
+    "id": "tar-1010",
+    "proyectoId": "proy-003",
+    "titulo": "Integración API REST",
+    "descripcion": "Consumir endpoints con Axios",
+    "responsableId": "usr-003",
+    "prioridad": "media",
+    "estado": "pendiente",
+    "fechaLimite": "2026-07-01",
+    "createdAt": "2026-06-01T15:00:00.000Z"
+  },
+  {
+    "id": "tar-1011",
+    "proyectoId": "proy-003",
+    "titulo": "Persistencia offline",
+    "descripcion": "Cache local de tareas",
+    "responsableId": "usr-002",
+    "prioridad": "baja",
+    "estado": "bloqueada",
+    "fechaLimite": "2026-06-05",
+    "createdAt": "2026-05-25T11:00:00.000Z"
+  },
+  {
+    "id": "tar-1012",
+    "proyectoId": "proy-004",
+    "titulo": "Exportar datos históricos",
+    "descripcion": "Migración completada del sistema anterior",
+    "responsableId": "usr-admin",
+    "prioridad": "media",
+    "estado": "finalizada",
+    "fechaLimite": "2026-03-01",
+    "createdAt": "2026-02-01T10:00:00.000Z"
+  },
+  {
+    "id": "tar-1013",
+    "proyectoId": "proy-001",
+    "titulo": "Documentar README",
+    "descripcion": "Instrucciones de ejecución y endpoints",
+    "responsableId": "usr-002",
+    "prioridad": "media",
+    "estado": "pendiente",
+    "fechaLimite": "2026-06-01",
+    "createdAt": "2026-05-28T13:00:00.000Z"
+  },
+  {
+    "id": "tar-1014",
+    "proyectoId": "proy-002",
+    "titulo": "Historial de cambios UI",
+    "descripcion": "Mostrar auditoría en detalle de tarea",
+    "responsableId": "usr-001",
+    "prioridad": "alta",
+    "estado": "pendiente",
+    "fechaLimite": "2026-06-18",
+    "createdAt": "2026-06-09T07:00:00.000Z"
+  },
+  {
+    "id": "tar-1015",
+    "proyectoId": "proy-001",
+    "titulo": "Validaciones de negocio",
+    "descripcion": "Reglas de responsable, estado y prioridad en servicios",
+    "responsableId": "usr-lider",
+    "prioridad": "critica",
+    "estado": "finalizada",
+    "fechaLimite": "2026-06-12",
+    "createdAt": "2026-06-02T08:30:00.000Z"
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "proy-001",
+    "codigo": "DDS-API",
+    "nombre": "Portal de alumnos",
+    "descripcion": "Sistema interno de seguimiento académico",
+    "estado": "activo",
+    "integrantes": ["usr-admin", "usr-lider", "usr-001", "usr-002"]
+  },
+  {
+    "id": "proy-002",
+    "codigo": "DDS-WEB",
+    "nombre": "Frontend Task Manager",
+    "descripcion": "Interfaz React para gestión de tareas",
+    "estado": "activo",
+    "integrantes": ["usr-lider", "usr-001", "usr-003"]
+  },
+  {
+    "id": "proy-003",
+    "codigo": "DDS-MOB",
+    "nombre": "App móvil DDS",
+    "descripcion": "Cliente móvil para consulta de tareas",
+    "estado": "pausado",
+    "integrantes": ["usr-admin", "usr-002", "usr-003"]
+  },
+  {
+    "id": "proy-004",
+    "codigo": "DDS-LEG",
+    "nombre": "Migración legacy",
+    "descripcion": "Proyecto finalizado de migración de datos",
+    "estado": "finalizado",
+    "integrantes": ["usr-admin", "usr-lider"]
+  }
+]
